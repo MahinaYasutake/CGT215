@@ -1,4 +1,4 @@
-// CGT 215 Final Project Beta: Pac-Man
+// CGT 215 Final Project: Pac-Man
 // Mahina Yasutake
 //
 // A self-contained SFML recreation of one Pac-Man-style maze. The game uses
@@ -186,7 +186,7 @@ struct Ghost {
 class PacManGame {
 public:
     PacManGame()
-        : window_(sf::VideoMode(WindowWidth, WindowHeight), "CGT 215 Final Project - Pac-Man Beta"),
+        : window_(sf::VideoMode(WindowWidth, WindowHeight), "CGT 215 Final Project - Pac-Man"),
           random_(std::random_device{}()) {
         window_.setFramerateLimit(60);
         window_.setKeyRepeatEnabled(false);
@@ -640,7 +640,7 @@ private:
     void updateBonuses() {
         const int eaten = totalPellets_ - remainingPellets_;
         // Reveal the proposed bonus early enough that it is guaranteed to be
-        // part of a normal beta play session instead of a late-game surprise.
+        // part of a normal play session instead of a late-game surprise.
         if (!freezeCollected_ && !freezeVisible_ && eaten >= 11) {
             freezeVisible_ = true;
         }

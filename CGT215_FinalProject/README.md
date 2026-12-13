@@ -1,4 +1,4 @@
-# CGT 215 Final Project Beta - Pac-Man
+# CGT 215 Final Project - Pac-Man
 
 Mahina Yasutake
 
@@ -36,6 +36,6 @@ The Release post-build step copies the required SFML DLLs and `arial.ttf` beside
 
 The submitted ZIP also contains a ready-to-run `Release` folder. Double-click `RUN_GAME.bat` from the extracted project folder to launch that build without compiling it first.
 
-## Beta status
+## Final status
 
-The required gameplay loop and Ghost Freeze Bonus are implemented and compile successfully. This is a beta release, so movement timing, ghost balancing, maze appearance, and sound design can be refined for the final submission.
+The required gameplay loop, sound effects, original features, and Ghost Freeze Bonus are implemented and compile successfully. The included Release build is the final submission version.
